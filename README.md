@@ -2,7 +2,7 @@
 
 Aleksandar Stalevski, 3 December 2026
 
-- Read the report: https://akiakist.github.io/alphagenome2-indel-offset-solution/
-- PDF: https://akiakist.github.io/alphagenome2-indel-offset-solution/report.pdf
+- Read the report: https://aleksandarstalevski.github.io/alphagenome2-indel-offset-solution/
+- PDF: https://aleksandarstalevski.github.io/alphagenome2-indel-offset-solution/report.pdf
 
 By using this information, you agree to AlphaGenome Output Terms of Use found at https://deepmind.google.com/science/alphagenome/output-terms. The averages are my own modification of the service's outputs.

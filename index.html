@@ -9,8 +9,8 @@
 <meta property="og:type" content="article">
 <meta property="og:title" content="A solution to AlphaGenome 2&#x27;s indel offset: ranking SNVs and indels together">
 <meta property="og:description" content="DeepMind&#x27;s DNA model AlphaGenome 2 can score a harmless insertion or deletion as highly as a real disease variant, and the score changes with where the model&#x27;s reading window starts.">
-<meta property="og:url" content="https://akiakist.github.io/alphagenome2-indel-offset-solution/">
-<link rel="canonical" href="https://akiakist.github.io/alphagenome2-indel-offset-solution/">
+<meta property="og:url" content="https://aleksandarstalevski.github.io/alphagenome2-indel-offset-solution/">
+<link rel="canonical" href="https://aleksandarstalevski.github.io/alphagenome2-indel-offset-solution/">
 <link rel="icon" href="data:,">
 <style>
 :root { color-scheme: light; }
@@ -13678,7 +13678,7 @@ L 381.387283 212.813
 </svg></div><figcaption><b>Fig. 4 | Three further tests.</b> <b>a</b>, BCL11A: size of the score for 172 common insertions and deletions. Blue lines mark the regulatory variant rs1427407; the shaded band is within 0.02 of zero. <b>b</b>, Fine-mapped eQTLs: how well the score separates 95 likely causal insertions and deletions from matched controls (area under the curve; lines show the range over 2,000 resamples). <b>c</b>, LDLR promoter: spread of the score among variants with no measured effect. Open symbols, one call; filled symbols, mean of 16.</figcaption></figure>
 <p><strong>How this compares with DeepMind's benchmarks -</strong> The AlphaGenome 2 paper's tests use single-nucleotide variants only. The paper (posted 17 Nov, 2026) mentions nothing about the limitation and gives no warning. Since two days ago (1st Dec, 2026) its documentation says to judge insertions and deletions on a separate scale. I noticed the issue on 29 November and flagged it to Google DeepMind through a form on 30 November, one day before that warning was published; I do not know whether the two are connected. My tests cover the kind of variant the paper leaves out, and they show that the two kinds can share one ranking once my method of averaging is used leading to far better results.</p>
 <p>I will share data upon request and will gladly participate in further discussions on the topic. I am a final-year high school student passionate about biological sciences and am currently applying to university. Email me at <a href="mailto:aleksandar.stalevski1@gmail.com">aleksandar.stalevski1@gmail.com</a>!</p>
-<p class="small">My GitHub is currently empty as all of my projects about rare disease research are private, upon the completion of this current project it will be public at <a href="https://github.com/AkiAkiSt">github.com/AkiAkiSt</a>, along with another related project I made while at Carnegie Mellon University's Pre-College Program in Computational Biology and a couple others when I finish refining and updating them.</p>
+<p class="small">My GitHub is currently empty as all of my projects about rare disease research are private, upon the completion of this current project it will be public at <a href="https://github.com/AleksandarStalevski">github.com/AleksandarStalevski</a>, along with another related project I made while at Carnegie Mellon University's Pre-College Program in Computational Biology and a couple others when I finish refining and updating them.</p>
 <p class="notice">By using this information, you agree to AlphaGenome Output Terms of Use found at https://deepmind.google.com/science/alphagenome/output-terms. The averages are my own modification of the service's outputs.</p>
 </main>
 </body>
