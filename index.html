@@ -37,7 +37,6 @@ figure { margin: 28px 0 30px; }
 .plot svg { display: block; width: 100%; min-width: 640px; height: auto; }
 figcaption { font: 13.5px/1.5 Arial, "Helvetica Neue", Helvetica, "Liberation Sans", sans-serif; color: #16150f; margin-top: 10px; }
 figcaption b { font-weight: bold; }
-.doi { font: 13.5px/1.5 Arial, "Helvetica Neue", Helvetica, "Liberation Sans", sans-serif; color: #4a463c; text-align: center; margin: -20px 0 26px; }
 .small { font-size: 15px; line-height: 1.55; color: #4a463c; }
 .notice { font-style: italic; font-size: 14.5px; line-height: 1.5; color: #4a463c; margin: 22px 0 0; padding-top: 14px;
   border-top: 1px solid #c8c3b6; }
@@ -61,7 +60,6 @@ figcaption b { font-weight: bold; }
 <main>
 <h1>A solution to AlphaGenome 2's indel offset: <br>ranking SNVs and indels together</h1>
 <p class="byline">Aleksandar Stalevski · <a href="mailto:aleksandar.stalevski1@gmail.com">aleksandar.stalevski1@gmail.com</a> · 3 December 2026 · <a class="pdf" href="report.pdf">PDF</a></p>
-<p class="doi">DOI: <a href="https://doi.org/10.5281/zenodo.24806629">10.5281/zenodo.24806629</a></p>
 <div class="box">
 <p><strong>TL;DR:</strong> DeepMind's DNA model AlphaGenome 2 can score a harmless insertion or deletion as highly as a real disease variant, and the score changes with where the model's reading window starts. My method, scoring each variant 16 times with the window shifted and averaging the results, removes that for gene-activity scores on every test I ran, and allows insertions and deletions to be ranked together with single-letter changes. The AlphaGenome 2 paper published by Google DeepMind tests single-letter changes only, without giving a reason or listing this among the models’ limits.</p>
 <p>Google DeepMind's current fix, stitching, leaves this error on gene-activity scores, and they have to resort to scoring insertions and deletions separately. Benchmarks with my method in place rank better than using Google DeepMind’s method, and rank SNVs, deletions and insertions together as well as remove the offset associated with insertions or deletions.</p>
